@@ -1,0 +1,11 @@
+Scene 0 unique RGB444 background colors 34
+Scene 1 unique RGB444 background colors 49
+Scene 2 unique RGB444 background colors 18
+Scene 3 unique RGB444 background colors 37
+Scene 4 unique RGB444 background colors 41
+Scene 5 unique RGB444 background colors 40
+SCENES_PASS 6 x 320x240, 5 banks, RGB444
+SPRITES_PASS 65152 active addresses
+MAPS_PASS 3 levels, all obstacle, spawn and item coordinates agree
+PROJECT_SOURCES_PASS 31 source files referenced in XPR
+PUBLISHED_PROJECT_OPEN_PASS 31 (Vivado 2019.2, read-only, no warnings)

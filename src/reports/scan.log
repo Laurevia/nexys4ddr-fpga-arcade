@@ -1,0 +1,5 @@
+SCAN_RGB_PASS 00 307200 pixels, blanking, HSync, VSync
+SCAN_RGB_PASS 01 307200 pixels, blanking, HSync, VSync
+SCAN_RGB_PASS 02 307200 pixels, blanking, HSync, VSync
+SCAN_RGB_PASS 03 307200 pixels, blanking, HSync, VSync
+SCAN_RGB_PASS 16 307200 pixels, blanking, HSync, VSync

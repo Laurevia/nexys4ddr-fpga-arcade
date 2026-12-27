@@ -1,0 +1,12 @@
+BOARD_PINS_PASS 43
+PLACED_PINS_PASS 43
+ARCADE_SMOKE_PASS
+synth_design completed successfully
+opt_design completed successfully
+place_design completed successfully
+route_design completed successfully
+write_bitstream completed successfully
+ARCADE_TIMING: STATS.WNS 6.531490
+ARCADE_TIMING: STATS.WHS 0.019746
+ARCADE_BUILD_PASS arcade.bit
+8347b2df80c93986c7326aa33c2c0c8327278c8607ce59959da93d6bba979ca9  arcade.bit

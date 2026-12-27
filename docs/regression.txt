@@ -1,0 +1,45 @@
+BOARD_PINS_PASS 43
+PLACED_PINS_PASS 43
+BOARD_PINS_PASS 43
+Scene 0 unique RGB444 background colors 34
+Scene 1 unique RGB444 background colors 49
+Scene 2 unique RGB444 background colors 18
+Scene 3 unique RGB444 background colors 37
+Scene 4 unique RGB444 background colors 41
+Scene 5 unique RGB444 background colors 40
+SCENES_PASS 6 x 320x240, 5 banks, RGB444
+SPRITES_PASS 65152 active addresses
+MAPS_PASS 3 levels, all obstacle, spawn and item coordinates agree
+ARCADE_SMOKE_PASS
+tests/smoke.v:36: $finish called at 4550000 (1ps)
+ADXL362_SPI_PASS
+tests/sensor.v:36: $finish called at 93896000 (1ps)
+SPI_TO_MAZE_PASS 4 directions from ADXL362 serial samples to maze motion
+tests/through_sensor.v:51: $finish called at 86130000 (1ps)
+MENU_TILT_PASS
+RUNNER_MISSES_PASS log, gate, crate, wrong-left, gap, wrong-right, pause, restart
+RUNNER_PASS sections=60 meters=1920 seals=81 mask=0000003f
+SHOOTER_PASS frames=       1149 score=      9570 maxpower=          3
+stationary shield= 0 hp= 39 stage=0 won=0
+SHIELD_LOSS_PASS
+MAZE_CLEAR_PASS stage=          1 input_frames=       1330
+MAZE_CLEAR_PASS stage=          2 input_frames=       2888
+MAZE_CLEAR_PASS stage=          3 input_frames=       1900
+PIT_WALL_TIMEOUT_PASS
+FULL_GAME_PASS
+tests/full.v:124: $finish called at 526710000 (1ps)
+CUE_DELAY_PASS           0 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS           5 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          10 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          15 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          20 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          25 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          30 frames, 36 segments, all speeds and encounters
+tests/actions.v:49: $finish called at 106596000 (1ps)
+TILT_PLAY_PASS 3 mazes via raw sensor, VGA forward, dead zone, no sensor data
+tests/tilt.v:46: $finish called at 124700000 (1ps)
+ALIGN_PASS 8 sensor orientations, 4 directions, ambiguous/same-axis reject, timer hold, cancel
+tests/align.v:47: $finish called at 3520000 (1ps)
+VGA_SYNC_PASS 840000 clocks, two 640x480 frames
+tests/video.v:25: $finish called at 1680012000 (1ps)
+ARCADE_ALL_PASS

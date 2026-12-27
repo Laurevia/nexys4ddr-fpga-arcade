@@ -1,0 +1,10 @@
+BRAM_BANK_PASS bank 0 18 RAMB36E1 blocks verified
+BRAM_BANK_PASS bank 1 18 RAMB36E1 blocks verified
+BRAM_BANK_PASS bank 2 18 RAMB36E1 blocks verified
+BRAM_BANK_PASS bank 3 18 RAMB36E1 blocks verified
+BRAM_BANK_PASS bank 4 18 RAMB36E1 blocks verified
+BRAM_BANK_PASS tile 0 4 RAMB36E1 blocks verified
+BRAM_BANK_PASS tile 1 4 RAMB36E1 blocks verified
+BRAM_BANK_PASS tile 2 4 RAMB36E1 blocks verified
+BRAM_BANK_PASS tile 3 4 RAMB36E1 blocks verified
+GRAPHICS_INIT_PASS 106 RAMB36E1, 3473408 bits compared

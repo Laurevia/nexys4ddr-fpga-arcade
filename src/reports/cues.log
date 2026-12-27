@@ -1,0 +1,8 @@
+CUE_DELAY_PASS           0 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS           5 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          10 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          15 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          20 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          25 frames, 36 segments, all speeds and encounters
+CUE_DELAY_PASS          30 frames, 36 segments, all speeds and encounters
+tests/actions.v:48: $finish called at 106596000 (1ps)

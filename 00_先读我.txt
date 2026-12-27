@@ -1,0 +1,26 @@
+﻿FPGA 多游戏街机 V2   ·   Nexys 4 DDR 教学留存包
+
+01  双击 00_Start.html，离线阅读手册、查看源码、观看仿真演示和查阅引脚。
+    仿真演示文件位于 src/preview/arcade_demo.mp4。
+
+02  完整解压到可写的短英文目录，例如 D:/FPGA/Arcade_V2/。
+    建议用 Vivado 2019.2（含 Artix-7 支持）打开 Vivado/arcade.xpr。
+    器件 xc7a100tcsg324-1，设计顶层 arcade_top，仿真顶层 smoke。
+    不要只复制 XPR。保持 src 和其他目录相对位置。
+
+03  直接上板无需编译。仅用于 Nexys 4 DDR。
+    拨码全下，接好板载 USB 编程口、VGA 与电源，显示器选 VGA。
+    Open Hardware Manager → Open Target → Auto Connect。
+    右击 xc7a100t → Program Device，Debug probes file 留空。
+    唯一发布位流   BIT/arcade.bit
+    点击 Program，完成后轻按 CPU RESET。不要误按 PROG。
+    显示三款游戏的菜单，默认选中《云桥疾行》，LD0 亮。右键选择《星际防线》，再按一次选择《重力秘境》。
+    JTAG 临时下载，断电后需重新下载。本包不写 Flash。
+
+04  无板实验可在 Vivado 中运行 Run Behavioral Simulation。
+    控制台通过标志为 ARCADE_SMOKE_PASS，passed 应为 1。
+    要重建工程或生成新的位流，请先备份，按手册中的说明使用 Tcl 脚本。
+
+05  首次使用前可用 Verify.ps1 或 sha256sum --quiet -c SHA256SUMS.txt 校验。
+    发布位流 SHA-256
+    8347b2df80c93986c7326aa33c2c0c8327278c8607ce59959da93d6bba979ca9
